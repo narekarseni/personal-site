@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Narek Amirkhanyan</title>
+<meta name="description" content="Narek Amirkhanyan — host of Rearrange, an Armenian long-form interview podcast.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Armenian:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fafaf9;
+    --text: #1c1917;
+    --muted: #78716c;
+    --line: #e7e5e4;
+    --accent: #c2410c;
+    --card: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0c0a09;
+      --text: #f5f5f4;
+      --muted: #a8a29e;
+      --line: #292524;
+      --accent: #fb923c;
+      --card: #1c1917;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0c0a09;
+    --text: #f5f5f4;
+    --muted: #a8a29e;
+    --line: #292524;
+    --accent: #fb923c;
+    --card: #1c1917;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Inter", "Noto Sans Armenian", system-ui, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 96px 24px 64px; }
+  a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }
+  a:hover { color: var(--accent); text-decoration-color: currentColor; }
+
+  header { margin-bottom: 64px; }
+  .avatar {
+    width: 72px; height: 72px; border-radius: 50%;
+    background: var(--accent); color: var(--bg);
+    display: grid; place-items: center;
+    font-weight: 600; font-size: 26px; margin-bottom: 28px;
+  }
+  h1 { font-size: 32px; font-weight: 600; letter-spacing: -0.02em; }
+  .role { color: var(--muted); margin-top: 4px; }
+  .bio { margin-top: 24px; font-size: 17px; }
+  .bio + .bio { margin-top: 12px; }
+
+  section { margin-bottom: 56px; }
+  h2 {
+    font-size: 13px; font-weight: 500; text-transform: uppercase;
+    letter-spacing: 0.08em; color: var(--muted); margin-bottom: 20px;
+  }
+
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+  .stat b { display: block; font-size: 24px; font-weight: 600; letter-spacing: -0.02em; }
+  .stat span { color: var(--muted); font-size: 14px; }
+
+  ul.episodes { list-style: none; }
+  ul.episodes li { border-top: 1px solid var(--line); }
+  ul.episodes li:last-child { border-bottom: 1px solid var(--line); }
+  ul.episodes a { display: flex; gap: 16px; padding: 14px 0; text-decoration: none; }
+  .num { color: var(--muted); font-variant-numeric: tabular-nums; min-width: 40px; }
+  .ep-title { flex: 1; }
+  .ep-guest { display: block; font-weight: 500; }
+  .ep-topic { display: block; color: var(--muted); font-size: 14px; }
+  ul.episodes a:hover .ep-guest { color: var(--accent); }
+
+  .links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .links a {
+    border: 1px solid var(--line); border-radius: 999px;
+    padding: 8px 16px; text-decoration: none; font-size: 15px;
+  }
+  .links a:hover { border-color: var(--accent); }
+
+  footer { color: var(--muted); font-size: 14px; margin-top: 80px; }
+
+  @media (max-width: 480px) {
+    main { padding: 56px 16px 48px; }
+    h1 { font-size: 28px; }
+    .stat b { font-size: 20px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="avatar" aria-hidden="true">NA</div>
+    <h1>Narek Amirkhanyan</h1>
+    <p class="role">Նարեկ Ամիրխանյան · Podcast host</p>
+    <p class="bio">I host <a href="https://plus.rearrange.am">Rearrange</a> (Ռեարենջ), a long-form Armenian interview podcast. Since 2020 I've sat down with founders, artists, scientists, politicians and thinkers for unhurried conversations about the ideas shaping Armenia and the world.</p>
+    <p class="bio">I'm curious about technology, business, society and the people behind them.</p>
+  </header>
+
+  <section>
+    <h2>Rearrange in numbers</h2>
+    <div class="stats">
+      <div class="stat"><b>330+</b><span>episodes</span></div>
+      <div class="stat"><b>310</b><span>guests</span></div>
+      <div class="stat"><b>2020</b><span>on air since</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Latest episodes</h2>
+    <ul class="episodes">
+      <li><a href="https://www.youtube.com/watch?v=19q6k6X4cHs"><span class="num">#332</span><span class="ep-title"><span class="ep-guest">Գոռ Մադոյան</span><span class="ep-topic">Քաղաքական մեդիա, խոսքի ազատությունը, նոր սահմանադրությունը</span></span></a></li>
+      <li><a href="https://www.youtube.com/watch?v=vq9Y6Q8_Ovg"><span class="num">#331</span><span class="ep-title"><span class="ep-guest">Արմեն Քոչարյան</span><span class="ep-topic">DigiTec 2026-ը, Արմաթ լաբերը, Կոդ գրելու ավարտը</span></span></a></li>
+      <li><a href="https://www.youtube.com/watch?v=Pybe8gHhh5w"><span class="num">#330</span><span class="ep-title"><span class="ep-guest">Արմեն Սարգսյան, Վազգեն Օհանյան</span><span class="ep-topic">Հումոր գողանալը, «AI» կոմիկները, սիթքոմների փողերը</span></span></a></li>
+      <li><a href="https://www.youtube.com/watch?v=3wfBl6Y0vkM"><span class="num">#329</span><span class="ep-title"><span class="ep-guest">Ստեփան Ազարյան</span><span class="ep-topic">Բրենդինգի գաղտնիքները, վստահության դեֆիցիտը, ճաշակը</span></span></a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Find me</h2>
+    <div class="links">
+      <a href="https://plus.rearrange.am">Rearrange</a>
+      <a href="#">YouTube</a>
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Email</a>
+    </div>
+  </section>
+
+  <footer>© 2026 Narek Amirkhanyan</footer>
+</main>
+</body>
+</html>
